@@ -1,4 +1,6 @@
-## Hi there 👋
+## About me
+
+Self-taught developer building real-world projects in Python, HTML, etc, driven by curiosity, consistency, and a passion for growth.
 
 <!--
 **MatiasFuchs/MatiasFuchs** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
